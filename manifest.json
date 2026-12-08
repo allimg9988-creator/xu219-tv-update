@@ -1,0 +1,22 @@
+{
+ "version": "1.5.1",
+ "notes": "频道与界面更新。",
+ "payloadFile": "payload-1.5.1.zip.b64",
+ "payloadUrl": "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64",
+ "payloadParts": [
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part01",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part02",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part03",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part04",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part05",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part06",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part07",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part08",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part09",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part10"
+ ],
+ "sha256": "e2f6032c27661938fd1567dfa557c1addc57728cc06b7749de6c5c05214e880a",
+ "size": 4298712,
+ "full": true,
+ "publishedAt": "2026-12-08T13:13:49.973Z"
+}
