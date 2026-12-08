@@ -1,22 +1,22 @@
 {
- "version": "1.5.1",
- "notes": "频道与界面更新。",
- "payloadFile": "payload-1.5.1.zip.b64",
- "payloadUrl": "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64",
+ "version": "1.5.2",
+ "notes": "v1.5.2：液态玻璃界面；87 台频道源验证清理（央视32/卫视35/港澳台9/海外中文4/音乐7）；记住好源秒开、坏源快跳；全屏切台返回不退出；无效源标记；最近观看满1分钟记录。",
+ "payloadFile": "payload-1.5.2.zip.b64",
+ "payloadUrl": "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64",
  "payloadParts": [
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part01",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part02",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part03",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part04",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part05",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part06",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part07",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part08",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part09",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.1.zip.b64.part10"
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64.part01",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64.part02",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64.part03",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64.part04",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64.part05",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64.part06",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64.part07",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64.part08",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64.part09",
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.2.zip.b64.part10"
  ],
- "sha256": "e2f6032c27661938fd1567dfa557c1addc57728cc06b7749de6c5c05214e880a",
- "size": 4298712,
+ "sha256": "292beb84eba83d96aa961c82f43924271f9a1585de1f9a56d2ed3e4ef7e90539",
+ "size": 4317345,
  "full": true,
- "publishedAt": "2026-12-08T13:13:49.973Z"
+ "publishedAt": "2026-12-08T14:49:50.809Z"
 }
