@@ -1,23 +1,13 @@
 {
- "version": "1.5.4",
- "notes": "台湾台增补：港澳台新增中视综合、华视综合、中天新闻、民视新闻、TVBS新闻、中天美洲、东森美洲、CGN中文台、美丽人生电视台、唯心电视，共119台。",
- "payloadFile": "payload-1.5.4.zip.b64",
- "payloadUrl": "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64",
+ "version": "1.5.5",
+ "notes": "源修复：CCTV-1 删除实测播广告的源1，改以验证通过的源优先播放。共119台、239个源。",
+ "payloadFile": "payload-1.5.5.zip.b64",
+ "payloadUrl": "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.5.zip.b64",
  "payloadParts": [
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part01",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part02",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part03",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part04",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part05",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part06",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part07",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part08",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part09",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part10",
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.4.zip.b64.part11"
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.5.zip.b64.part01"
  ],
- "sha256": "fafc5051b05545f534ac24e8563294b91fad57540700b104c780eb139c6208e5",
- "size": 4527631,
- "full": true,
- "publishedAt": "2026-12-09T01:08:01.795Z"
+ "sha256": "8d067eaa934a92011d36cb264e0e3770a381c55a416f60f59dbcaee3e81acf88",
+ "size": 59680,
+ "full": false,
+ "publishedAt": "2026-12-09T11:10:13.299Z"
 }
