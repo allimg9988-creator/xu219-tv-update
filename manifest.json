@@ -1,13 +1,13 @@
 {
- "version": "1.5.7",
- "notes": "源修复：CCTV-1 广告源（198.204.228.26，间歇插播电话购物广告）已删除，改用四条经 10 分钟帧检干净且有台标的源；同主机在 CCTV-2/6/14/15 降为末位备用。共119台、241个源。",
- "payloadFile": "payload-1.5.7.zip.b64",
- "payloadUrl": "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.7.zip.b64",
+ "version": "1.5.8",
+ "notes": "CCTV-1源修复：只留2条经帧检真节目带台标的源，广告/假源永久黑名单并清除旧记忆，第一条即真节目。",
+ "payloadFile": "payload-1.5.8.zip.b64",
+ "payloadUrl": "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.8.zip.b64",
  "payloadParts": [
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.7.zip.b64.part01"
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.8.zip.b64.part01"
  ],
- "sha256": "edd54a046b7aef435ff399b8c93124830897a6d575a1330d849fede88c2a4cdc",
- "size": 59702,
+ "sha256": "1d32b84e9f9c27da073e273ae3604af2d2bf0000508348abceffc76fb14c3cb7",
+ "size": 60278,
  "full": false,
- "publishedAt": "2026-12-10T15:20:50.491Z"
+ "publishedAt": "2026-12-12T20:49:14.348Z"
 }
