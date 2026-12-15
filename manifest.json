@@ -1,13 +1,13 @@
 {
- "version": "1.5.12",
- "notes": "按标记清单摘除两条广告源：CCTV-2 第2条、CCTV-6 第1条；两台其余源已验活，打开应用后自动移回主列表。",
- "payloadFile": "payload-1.5.12.zip.b64",
- "payloadUrl": "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.12.zip.b64",
+ "version": "1.5.13",
+ "notes": "移除风云音乐一条中途切广告的源",
+ "payloadFile": "payload-1.5.13.zip.b64",
+ "payloadUrl": "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.13.zip.b64",
  "payloadParts": [
-  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.12.zip.b64.part01"
+  "https://raw.githubusercontent.com/allimg9988-creator/xu219-tv-update/main/payload-1.5.13.zip.b64.part01"
  ],
- "sha256": "d643e2c936ba95c176c16c6821cd900e0d809044ae87dc6e13de07bb582d13e5",
+ "sha256": "40f72ac764c32d755f4618a1674c7e25837f06f10b6a31ea53bb6056812d5508",
  "size": 60670,
  "full": false,
- "publishedAt": "2026-12-15T13:02:31.249Z"
+ "publishedAt": "2026-12-15T14:48:16.838Z"
 }
